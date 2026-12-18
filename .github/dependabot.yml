@@ -1,5 +1,14 @@
 ---
 version: 2
+
+multi-ecosystem-groups:
+  infrastructure:
+    schedule:
+      interval: "weekly"
+      day: "friday"
+      time: "17:00"
+      timezone: "America/Chicago"
+
 updates:
   - package-ecosystem: "pip"
     directory: "/"
@@ -31,27 +40,7 @@ updates:
     cooldown:
       default-days: 7
 
-  - package-ecosystem: "github-actions"
-    directory: "/"
-    schedule:
-      interval: "weekly"
-      day: "friday"
-      time: "17:00"
-      timezone: "America/Chicago"
-    cooldown:
-      default-days: 7
-
-  - package-ecosystem: "docker"
-    directory: "/"
-    schedule:
-      interval: "weekly"
-      day: "friday"
-      time: "17:00"
-      timezone: "America/Chicago"
-    cooldown:
-      default-days: 7
-
-  - package-ecosystem: "pre-commit" # zizmor: ignore[dependabot-cooldown]
+  - package-ecosystem: "pre-commit"
     directory: "/"
     groups:
       pre-commit-minor-and-patch:
@@ -63,10 +52,26 @@ updates:
       day: "friday"
       time: "17:00"
       timezone: "America/Chicago"
+    cooldown:
+      default-days: 7
 
-  - package-ecosystem: "devcontainers" # zizmor: ignore[dependabot-cooldown]
+  - package-ecosystem: "github-actions"
     directory: "/"
-    schedule:
-      interval: weekly
-      time: "17:00"
-      timezone: America/Chicago
+    patterns: ["*"]
+    multi-ecosystem-group: "infrastructure"
+    cooldown:
+      default-days: 7
+
+  - package-ecosystem: "docker"
+    directory: "/"
+    patterns: ["*"]
+    multi-ecosystem-group: "infrastructure"
+    cooldown:
+      default-days: 7
+
+  - package-ecosystem: "devcontainers"
+    directory: "/"
+    patterns: ["*"]
+    multi-ecosystem-group: "infrastructure"
+    cooldown:
+      default-days: 7

@@ -16,3 +16,5 @@ README.md
 Makefile
 node_modules/
 .gh-anchor.toml
+.pnpm-store
+AGENTS.md
