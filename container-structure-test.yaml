@@ -4,17 +4,17 @@ commandTests:
   - name: "go"
     command: "go"
     args: ["version"]
-    expectedOutput: ["go version go1\\.27\\.3"]
+    expectedOutput: ["go version go1\\.27\\.5"]
 
   - name: "node"
     command: "node"
     args: ["--version"]
-    expectedOutput: ["v24\\.22\\.2"]
+    expectedOutput: ["v24\\.24\\.0"]
 
   - name: "npm"
     command: "npm"
     args: ["--version"]
-    expectedOutput: ["12\\.2\\.1"]
+    expectedOutput: ["12\\.2\\.3"]
 
   - name: "npx"
     command: "npx"
@@ -24,12 +24,12 @@ commandTests:
   - name: "corepack"
     command: "corepack"
     args: ["--version"]
-    expectedOutput: ["0\\.36\\.0"]
+    expectedOutput: ["0\\.37\\.0"]
 
   - name: "pnpm"
     command: "pnpm"
     args: ["--version"]
-    expectedOutput: ["12\\.16\\.1"]
+    expectedOutput: ["12\\.30\\.1"]
     excludedOutput:
       - "not found"
       - "No such file or directory"
@@ -48,7 +48,7 @@ commandTests:
   - name: "uv"
     command: "uv"
     args: ["--version"]
-    expectedOutput: ["uv 0\\.13\\.6"]
+    expectedOutput: ["uv 0\\.14\\.0"]
 
   - name: "pre-commit"
     command: "pre-commit"
@@ -72,17 +72,17 @@ commandTests:
   - name: "zizmor"
     command: "zizmor"
     args: ["--version"]
-    expectedOutput: ["zizmor 1\\.31\\.1"]
+    expectedOutput: ["zizmor 1\\.33\\.1"]
 
   - name: "trivy"
     command: "trivy"
     args: ["--version"]
-    expectedOutput: ["Version: 0\\.76\\.1"]
+    expectedOutput: ["Version: 0\\.77\\.0"]
 
   - name: "hadolint"
     command: "hadolint"
     args: ["--version"]
-    expectedOutput: ["Haskell Dockerfile Linter 2\\.15\\.1"]
+    expectedOutput: ["Haskell Dockerfile Linter 2\\.16\\.1"]
 
   - name: "jq"
     command: "jq"
