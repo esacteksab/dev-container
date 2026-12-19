@@ -1,19 +1,16 @@
 [env]
-
-  [env._]
-
-    [env._.python]
-
-      [env._.python.venv]
-        create = true
-        path   = ".venv"
+[env._]
+[env._.python]
+[env._.python.venv]
+create = true
+path = ".venv"
 
 [tools]
-  go            = "1.27"
-  node          = "24"
-  npm           = "12"
-  pnpm          = "12"
-  python        = "3.15"
-  uv            = "0.13.6"
-  golangci-lint = "2.15.0"
-  hadolint      = "2.15.1"
+go = "1.27"
+node = "24"
+npm = "12"
+pnpm = "12"
+python = "3.15"
+uv = "0.14.0"
+golangci-lint = "2.16.0"
+hadolint = "2.16.1"
