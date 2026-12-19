@@ -82,7 +82,7 @@ commandTests:
   - name: "hadolint"
     command: "hadolint"
     args: ["--version"]
-    expectedOutput: ["Haskell Dockerfile Linter 2\\.16\\.1"]
+    expectedOutput: ["Haskell Dockerfile Linter 2\\.17\\.0"]
 
   - name: "jq"
     command: "jq"
